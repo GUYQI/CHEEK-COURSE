@@ -1,0 +1,4 @@
+David Libre — SIL Open Font License 1.1 (Monotype Imaging / Meir Sadan). Subset to Hebrew + Latin.
+Open Sans — SIL Open Font License 1.1 (The Open Sans Project Authors). Variable weight 400–700, subset to Hebrew + Latin + Pinyin.
+Noto Serif CJK SC — SIL Open Font License 1.1 (Adobe / Google). Subset to the Chinese characters used in the course.
+Subsets are produced by scripts/fonts.py. Full licence text: https://openfontlicense.org
