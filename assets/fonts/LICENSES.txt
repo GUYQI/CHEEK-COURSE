@@ -2,3 +2,5 @@ David Libre — SIL Open Font License 1.1 (Monotype Imaging / Meir Sadan). Subse
 Open Sans — SIL Open Font License 1.1 (The Open Sans Project Authors). Variable weight 400–700, subset to Hebrew + Latin + Pinyin.
 Noto Serif CJK SC — SIL Open Font License 1.1 (Adobe / Google). Subset to the Chinese characters used in the course.
 Subsets are produced by scripts/fonts.py. Full licence text: https://openfontlicense.org
+Web fonts (round 3b), loaded from jsDelivr / Fontsource, not shipped in the build; see data/webfonts.yaml:
+Karantina (Rosalie Wagner), Miriam Libre (Michal Sahar), IBM Plex Sans Hebrew (IBM), Ma Shan Zheng (Ma ShanZheng) — all SIL Open Font License 1.1.
